@@ -1,4 +1,4 @@
-# LIGHSum 
+<img width="1801" height="935" alt="8d22918e-67da-4955-9fc3-80059f47326d" src="https://github.com/user-attachments/assets/b95c54fb-37bc-4e55-ac1f-eeaade670a1e" /># LIHGHSum
 
 Implementation of LIGHSum for long-document extractive summarization.
 
